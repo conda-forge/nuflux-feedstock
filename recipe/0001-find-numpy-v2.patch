@@ -1,0 +1,25 @@
+From 23dc8dcc94468bbffc70bfc0b01e6482eca0c375 Mon Sep 17 00:00:00 2001
+From: Jakob van Santen <jvansanten@gmail.com>
+Date: Fri, 4 Dec 2026 17:46:06 +0100
+Subject: [PATCH] find-numpy-v2
+
+---
+ src/pybindings/meson.build | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/pybindings/meson.build b/src/pybindings/meson.build
+index f07dbe6..e76397f 100644
+--- a/src/pybindings/meson.build
++++ b/src/pybindings/meson.build
+@@ -12,7 +12,7 @@ else
+   # Find numpy
+   numpy = run_command(
+     python,'-c',
+-    'import importlib.util,os;print(os.path.join(importlib.util.find_spec("numpy").submodule_search_locations[0],"core","include"))',
++    'import numpy;print(numpy.get_include())',
+     check: true,
+     )
+   if numpy.returncode()==0
+-- 
+2.53.0
+
