@@ -7,6 +7,8 @@ package:
 source:
   url: https://github.com/icecube/nuflux/archive/refs/tags/v{{ version }}.tar.gz
   sha256: 65cb0c284cc46e1006f1eb1fba296b84e30a148d4386887de152961ba711d6b8
+  patches:
+    - 0001-find-numpy-v2.patch
 
 build:
   number: 5
