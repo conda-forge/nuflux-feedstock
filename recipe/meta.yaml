@@ -11,7 +11,7 @@ source:
     - 0001-find-numpy-v2.patch
 
 build:
-  number: 5
+  number: 6
   skip: true  # [win]
 
 requirements:
